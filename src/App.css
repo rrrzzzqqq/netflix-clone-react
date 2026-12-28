@@ -1,0 +1,195 @@
+body {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 2%,
+      rgba(0, 0, 0, 0.55) 9%,
+      rgba(0, 0, 0, 0.35) 70%
+    ),
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 60%,
+      rgba(0, 0, 0, 0.45) 80%,
+      rgba(0, 0, 0, 0.25) 95%
+    ),
+    url("./assets/rendang.jpg");
+  background-size: cover;
+  background-position: 0%;
+  background-color: #000000;
+  margin: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#logo {
+  width: 89px;
+}
+
+.translation-wrapper {
+  position: relative;
+}
+
+.languages-option {
+  display: none;
+  position: absolute;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 130px;
+  height: 50px;
+  background-color: white;
+  font-size: 10px;
+}
+
+.languages-option.show-up {
+  display: block;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#translation,
+#masuk {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90px;
+  height: 30px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+}
+
+#translation {
+  background-color: transparent;
+  color: white;
+  border: 1px solid rgb(255, 255, 255);
+}
+
+#translation.show-up {
+  border: 1px solid #ff0000;
+}
+
+#masuk {
+  background-color: red;
+  cursor: pointer;
+  color: white;
+  transition:
+    background-color 0.05s ease 0.05s,
+    transform 0.05s ease 0.05s;
+}
+
+#masuk:hover,
+#mulai:hover {
+  background-color: rgb(214, 0, 0);
+}
+
+.promo {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.promo h1 {
+  margin-bottom: 10px;
+}
+
+.subPromo {
+  color: white;
+}
+
+.subPromo p {
+  margin: 10px 0;
+}
+
+.down {
+  font-size: 20px;
+}
+.alamatMulai {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+input {
+  width: min(420px, 100%);
+  height: 40px;
+  border-radius: 5px;
+  font-size: 16px;
+  border: none;
+}
+
+#mulai {
+  margin: 10px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 50px;
+  border-radius: 5px;
+  text-align: center;
+  background-color: red;
+  cursor: pointer;
+  font-size: 20px;
+  color: white;
+  transition:
+    background-color 0.05s ease 0.05s,
+    transform 0.05s ease 0.05s;
+  flex-shrink: 0;
+  font-weight: bold;
+}
+
+.bar {
+  width: 100vw;
+  margin-left: -35px;
+  display: block;
+  margin-top: 30px;
+}
+
+.bottom {
+  background-color: black;
+  width: 100vw;
+  margin-left: -35px;
+}
+
+.h2-daftar-film {
+  color: white;
+}
+
+.daftar-film {
+  margin: 10px 35px 10px 35px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.daftar-film img {
+  width: 100%;
+  border-radius: 10px;
+  aspect-ratio: 1 / 1.5;
+  object-fit: cover;
+  height: 150px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.daftar-film img:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
